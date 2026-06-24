@@ -1,0 +1,55 @@
+<html>
+<head>
+    <title>Contact Form</title>
+</head>
+<body>
+
+    <img src="pk.jfif" width="200" height="100" >
+
+    <h1>Contact Form</h1>
+
+    <form action="welcome.html" method="get">
+
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="username" required>
+        <br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="password">Password:</label><br>
+        <textarea id="password" name="password" minlength="4" required></textarea>
+        <br><br>
+
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" name="age" min="16" max="26" required>
+        <br><br>
+
+        <label for="phone">Phone No:</label><br>
+        <input type="tel" id="phone" name="phone"
+               pattern="[0-9]{10}"
+               placeholder="Enter 10-digit number"
+               required>
+        <br><br>
+
+        <label>Skills:</label><br>
+        <input type="checkbox" name="skills" value="HTML"> HTML
+        <input type="checkbox" name="skills" value="CSS"> CSS
+        <input type="checkbox" name="skills" value="JavaScript"> JavaScript
+        <br><br>
+
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" required>
+        <br><br>
+
+        <input type="submit" value="Submit">
+<h2 id="message">welcome</h2>
+<button onclick="changetext()">click me</button>
+<script>
+function changetext(){document.getElementById("message").innerHTML="Hello,Freshers!";
+}
+
+    </form>
+</body>
+</html>

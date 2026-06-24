@@ -1,0 +1,14 @@
+body {
+background-color:purple;
+font-family:Arial,sans-serif;
+}
+.menu section {
+background color:gray;
+padding:100px;
+width:50%;
+}
+.list section {
+background color:red;
+padding:150px;
+width:50%
+}

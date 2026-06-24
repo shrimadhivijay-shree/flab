@@ -1,0 +1,17 @@
+<html>
+<head>
+<title>STUDENT CLUB MANAGEMENT</title>
+<style>
+.header {
+background-color:grey;
+padding:40px;
+text-align:center;
+}
+.footer{
+backgroud -color:pink;
+padding:20px;
+text-align:center;
+}
+</style>
+</head>
+</html>
